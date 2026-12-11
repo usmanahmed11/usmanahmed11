@@ -99,6 +99,78 @@
     <tr>
       <td width="50%">
         <div align="center">
+          <h3>🎓 eTraining LMS</h3>
+          <p>Enterprise multi-tenant Learning Management System on Moodle 4.5 &amp; IOMAD. Custom plugins for course catalogs, rule-based learning paths, SCORM 1.2/2004, certificates with public verification and recertification, compliance reporting, Stripe subscriptions, and SSO with strict per-company data isolation.</p>
+          <p>
+            <img src="https://img.shields.io/badge/PHP%208-777BB4?style=flat-square&logo=php&logoColor=white"/>
+            <img src="https://img.shields.io/badge/Moodle%204.5-F98012?style=flat-square&logo=moodle&logoColor=white"/>
+            <img src="https://img.shields.io/badge/IOMAD-2D3748?style=flat-square&logoColor=white"/>
+            <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&logo=mariadb&logoColor=white"/>
+            <img src="https://img.shields.io/badge/SCORM-FF6B6B?style=flat-square&logoColor=white"/>
+            <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
+            <a href="https://etraintoday.com/" target="_blank">
+              <img src="https://img.shields.io/badge/🔗%20Live%20Demo-6A5ACD?style=for-the-badge&logoColor=white"/>
+            </a>
+            <a href="https://etraininglms.com/" target="_blank">
+              <img src="https://img.shields.io/badge/🎓%20LMS%20Portal-6A5ACD?style=for-the-badge&logoColor=white"/>
+            </a>
+          </p>
+        </div>
+      </td>
+      <td width="50%">
+        <div align="center">
+          <h3>🤖 AutoBid AI</h3>
+          <p>Autonomous freelance bidding agent. Monitors the Freelancer REST API, scores projects by freshness and skill relevance, writes tailored proposals with low-latency Groq LLMs, and submits rate-limited bids with quota caps, cooldown locks and real-time WhatsApp alerts via Twilio.</p>
+          <p>
+            <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+            <img src="https://img.shields.io/badge/Groq%20AI-F55036?style=flat-square&logoColor=white"/>
+            <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white"/>
+            <img src="https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white"/>
+            <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+          </p>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%">
+        <div align="center">
+          <h3>🐎 Equetica</h3>
+          <p>All-in-one equestrian performance and horse show management platform. Runs shows end to end (classes, entries, stalls, prize money, championship points with USEF integration), plus barn and horse records, arena scheduling with Google Calendar sync, split billing, and QuickBooks sync.</p>
+          <p>
+            <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+            <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
+            <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+            <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
+            <img src="https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white"/>
+            <img src="https://img.shields.io/badge/QuickBooks-2CA01C?style=flat-square&logo=quickbooks&logoColor=white"/>
+            <img src="https://img.shields.io/badge/AWS%20S3-569A31?style=flat-square&logo=amazons3&logoColor=white"/>
+            <a href="https://equetica.com/" target="_blank">
+              <img src="https://img.shields.io/badge/🔗%20Live%20Demo-6A5ACD?style=for-the-badge&logoColor=white"/>
+            </a>
+          </p>
+        </div>
+      </td>
+      <td width="50%">
+        <div align="center">
+          <h3>📈 Growth Tracker HR</h3>
+          <p>HR management system for tracking employee growth, managing records, and scheduling performance reviews.</p>
+          <p>
+            <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white"/>
+            <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black"/>
+            <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+            <a href="https://github.com/usmanahmed11/GrowthTracker-backend" target="_blank">
+              <img src="https://img.shields.io/badge/📁%20Backend-000000?style=for-the-badge&logo=github&logoColor=white"/>
+            </a>
+            <a href="https://github.com/usmanahmed11/GrowthTracker-frontend" target="_blank">
+              <img src="https://img.shields.io/badge/📁%20Frontend-000000?style=for-the-badge&logo=github&logoColor=white"/>
+            </a>
+          </p>
+        </div>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%">
+        <div align="center">
           <h3>🤖 DocuMind AI</h3>
           <p>Enterprise-grade Retrieval-Augmented Generation (RAG) and document intelligence platform. Features semantic chunking, Pinecone hybrid search, and LangGraph multi-agent workflows for automated report generation.</p>
           <p>
@@ -255,6 +327,12 @@
             <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white"/>
             <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
             <img src="https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white"/>
+            <a href="https://github.com/usmanahmed11/CarRental-Frontend" target="_blank">
+              <img src="https://img.shields.io/badge/📁%20Frontend-000000?style=for-the-badge&logo=github&logoColor=white"/>
+            </a>
+            <a href="https://github.com/usmanahmed11/CarRental-Backend" target="_blank">
+              <img src="https://img.shields.io/badge/📁%20Backend-000000?style=for-the-badge&logo=github&logoColor=white"/>
+            </a>
           </p>
         </div>
       </td>
@@ -296,7 +374,7 @@
           <a href="https://www.usmanahmed.tech/" target="_blank">
             <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="Portfolio"/>
           </a>
-          <p>Personal portfolio showcasing Full Stack & AI engineering projects. Built with Next.js, TypeScript, and Tailwind CSS.</p>
+          <p>Personal portfolio showcasing Full Stack & AI engineering projects. Built with Next.js 16, TypeScript, and Tailwind CSS, with an AI chat assistant.</p>
           <p>
             <a href="https://www.usmanahmed.tech/" target="_blank">
               <img src="https://img.shields.io/badge/🔗%20Live%20Demo-6A5ACD?style=for-the-badge&logoColor=white"/>
